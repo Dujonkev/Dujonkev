@@ -1,0 +1,56 @@
+<h1 align="center">👋 Salut, moi c'est Kévin (MrDjango)</h1>
+
+<p align="center">
+  <b>Livreur le jour, domoticien la nuit 🛵🏠</b><br>
+  Je crée des intégrations <b>Home Assistant</b> 100 % en français, pensées pour la vraie vie : mes animaux, mon scooter, mes bus, ma box et mes gadgets Bluetooth.
+</p>
+
+<p align="center">
+  <a href="https://forum.hacf.fr/u/django06/activity"><img src="https://img.shields.io/badge/Forum-HACF-41BDF5?logo=homeassistant&logoColor=white" alt="Forum HACF"></a>
+  <img src="https://img.shields.io/badge/Home%20Assistant-intégrations-18BCF2?logo=homeassistant&logoColor=white" alt="Home Assistant">
+  <img src="https://img.shields.io/badge/HACS-3%20dans%20le%20store%20officiel-41BDF5" alt="HACS">
+  <img src="https://img.shields.io/badge/📍-Côte%20d'Azur-orange" alt="Côte d'Azur">
+</p>
+
+---
+
+## 🧩 Mes intégrations Home Assistant
+
+| | Intégration | Ce qu'elle fait | Version |
+|:-:|---|---|:-:|
+| 🐾 | **[Pet Manager](https://github.com/Dujonkev/pet-manager-home-assistant)** | Carnet de santé et de vie des animaux : soins avec rappels, promenades, pipi/caca 💧💩 sur la carte, carte Lovelace et appli Android | ![v](https://img.shields.io/github/v/release/Dujonkev/pet-manager-home-assistant?label=) |
+| 🐶 | **[Tractive Plus](https://github.com/Dujonkev/tractive-plus)** <br><sub>⭐ store HACS</sub> | Santé (cœur, respiration, sommeil), traceur, clôtures virtuelles : tout ce que l'intégration Tractive officielle ne montre pas | ![v](https://img.shields.io/github/v/release/Dujonkev/tractive-plus?label=) |
+| 🌴🚌 | **[Palm Bus](https://github.com/Dujonkev/palmbus)** <br><sub>⭐ store HACS</sub> | Bus de Cannes Pays de Lérins en temps réel : prochains passages, « Partir dans », dernier bus, bus sur la carte | ![v](https://img.shields.io/github/v/release/Dujonkev/palmbus?label=) |
+| 🔥 | **[Gilet chauffant](https://github.com/Dujonkev/heating-vest)** <br><sub>⭐ store HACS</sub> | Gilet chauffant Bluetooth piloté en local via un ESP32, chauffe auto au départ du scooter | ![v](https://img.shields.io/github/v/release/Dujonkev/heating-vest?label=) |
+| 📡 | **[SFR Box Plus](https://github.com/Dujonkev/sfr-box-plus)** | Box SFR en local : appairage par bouton WPS, appareils connectés, coupures internet, Wi-Fi | ![v](https://img.shields.io/github/v/release/Dujonkev/sfr-box-plus?label=) |
+| 🎒 | **[Sac à dos LED](https://github.com/Dujonkev/loy-backpack)** | Notifications Home Assistant sur l'écran 64×64 des sacs LOY SPACE : texte, GIF, météo, clignotants | ![v](https://img.shields.io/github/v/release/Dujonkev/loy-backpack?label=) |
+| 💡 | **[Light Sync Plus](https://github.com/Dujonkev/light-sync-plus)** | Toutes les lumières synchronisées : synchro écran TV/PC, ambiances, alerte lumineuse, réveil | ![v](https://img.shields.io/github/v/release/Dujonkev/light-sync-plus?label=) |
+| 🛵 | **[Ma tournée](https://github.com/Dujonkev/ma-tournee)** | Tournées de livraison en scooter : km, temps dehors, livraisons, énergie | ![v](https://img.shields.io/github/v/release/Dujonkev/ma-tournee?label=) |
+
+Toutes s'installent avec [HACS](https://hacs.xyz), se configurent depuis l'interface, et viennent avec une carte de tableau de bord prête à l'emploi et des blueprints.
+
+## ✨ Ce que j'aime faire
+
+- 🏡 **Domotique locale** : Home Assistant OS, Zigbee2MQTT, ESPHome, proxys Bluetooth
+- 📹 **Vidéosurveillance** : Frigate avec détection sur GPU
+- 🐳 **Auto-hébergement** : Docker, serveurs Linux
+- 🔍 **Rétro-ingénierie Bluetooth** d'objets du quotidien pour les rendre pilotables
+
+## 🛠️ Outils
+
+<p>
+  <img src="https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white" alt="Python">
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black" alt="JavaScript">
+  <img src="https://img.shields.io/badge/Home%20Assistant-18BCF2?logo=homeassistant&logoColor=white" alt="Home Assistant">
+  <img src="https://img.shields.io/badge/ESPHome-000000?logo=esphome&logoColor=white" alt="ESPHome">
+  <img src="https://img.shields.io/badge/Zigbee2MQTT-FFC135?logo=zigbee&logoColor=black" alt="Zigbee2MQTT">
+  <img src="https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white" alt="Docker">
+  <img src="https://img.shields.io/badge/Linux-FCC624?logo=linux&logoColor=black" alt="Linux">
+  <img src="https://img.shields.io/badge/Android-3DDC84?logo=android&logoColor=white" alt="Android">
+</p>
+
+## 💬 Me contacter
+
+Un bug, une idée, un appareil à intégrer ? Ouvre une **issue** sur le dépôt concerné ou écris-moi sur le **[forum HACF](https://forum.hacf.fr/c/decouverte-de-home-assistant/integration/61)**.
+
+<p align="center"><sub>Projets perso, non affiliés aux marques citées. Merci à la communauté Home Assistant 💙</sub></p>
