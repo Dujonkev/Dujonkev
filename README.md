@@ -8,7 +8,8 @@
 <p align="center">
   <a href="https://forum.hacf.fr/u/django06/activity"><img src="https://img.shields.io/badge/Forum-HACF-41BDF5?logo=homeassistant&logoColor=white" alt="Forum HACF"></a>
   <img src="https://img.shields.io/badge/Home%20Assistant-intégrations-18BCF2?logo=homeassistant&logoColor=white" alt="Home Assistant">
-  <img src="https://img.shields.io/badge/HACS-3%20dans%20le%20store%20officiel-41BDF5" alt="HACS">
+  <img src="https://img.shields.io/badge/Marketplace-8%20int%C3%A9grations%20%C2%B7%203%20officielles-41BDF5" alt="Marketplace : 8 intégrations, 3 officielles">
+  <img src="https://img.shields.io/badge/Android-2%20applis-3DDC84?logo=android&logoColor=white" alt="2 applis Android">
   <img src="https://img.shields.io/badge/📍-Côte%20d'Azur-orange" alt="Côte d'Azur">
 </p>
 
@@ -16,18 +17,20 @@
 
 ## 🧩 Mes intégrations Home Assistant
 
-| | Intégration | Ce qu'elle fait | Version |
-|:-:|---|---|:-:|
-| 🐾 | **[Pet Manager](https://github.com/Dujonkev/pet-manager-home-assistant)** | Carnet de santé et de vie des animaux : soins avec rappels, promenades, pipi/caca 💧💩 sur la carte, carte Lovelace et appli Android | ![v](https://img.shields.io/github/v/release/Dujonkev/pet-manager-home-assistant?label=) |
-| 🐶 | **[Tractive Plus](https://github.com/Dujonkev/tractive-plus)** <br><sub>⭐ store HACS</sub> | Santé (cœur, respiration, sommeil), traceur, clôtures virtuelles : tout ce que l'intégration Tractive officielle ne montre pas | ![v](https://img.shields.io/github/v/release/Dujonkev/tractive-plus?label=) |
-| 🌴🚌 | **[Palm Bus](https://github.com/Dujonkev/palmbus)** <br><sub>⭐ store HACS</sub> | Bus de Cannes Pays de Lérins en temps réel : prochains passages, « Partir dans », dernier bus, bus sur la carte | ![v](https://img.shields.io/github/v/release/Dujonkev/palmbus?label=) |
-| 🔥 | **[Gilet chauffant](https://github.com/Dujonkev/heating-vest)** <br><sub>⭐ store HACS</sub> | Gilet chauffant Bluetooth piloté en local via un ESP32, chauffe auto au départ du scooter | ![v](https://img.shields.io/github/v/release/Dujonkev/heating-vest?label=) |
-| 📡 | **[SFR Box Plus](https://github.com/Dujonkev/sfr-box-plus)** | Box SFR en local : appairage par bouton WPS, appareils connectés, coupures internet, Wi-Fi | ![v](https://img.shields.io/github/v/release/Dujonkev/sfr-box-plus?label=) |
-| 🎒 | **[Sac à dos LED](https://github.com/Dujonkev/loy-backpack)** | Notifications Home Assistant sur l'écran 64×64 des sacs LOY SPACE : texte, GIF, météo, clignotants | ![v](https://img.shields.io/github/v/release/Dujonkev/loy-backpack?label=) |
-| 💡 | **[Light Sync Plus](https://github.com/Dujonkev/light-sync-plus)** | Toutes les lumières synchronisées : synchro écran TV/PC, ambiances, alerte lumineuse, réveil | ![v](https://img.shields.io/github/v/release/Dujonkev/light-sync-plus?label=) |
-| 🛵 | **[Ma tournée](https://github.com/Dujonkev/ma-tournee)** | Tournées de livraison en scooter : km, temps dehors, livraisons, énergie | ![v](https://img.shields.io/github/v/release/Dujonkev/ma-tournee?label=) |
+| | Intégration | Ce qu'elle fait | Version | Forum |
+|:-:|---|---|:-:|:-:|
+| 🐾 | **[Pet Manager](https://github.com/Dujonkev/pet-manager-home-assistant)** | Carnet de santé et de vie des animaux : soins avec rappels, promenades, pipi/caca 💧💩 sur la carte, carte Lovelace et appli Android | ![v](https://img.shields.io/github/v/release/Dujonkev/pet-manager-home-assistant?label=) | [💬](https://forum.hacf.fr/t/86724) |
+| 🐶 | **[Tractive Plus](https://github.com/Dujonkev/tractive-plus)** <br><sub>⭐ Marketplace officiel</sub> | Santé (cœur, respiration, sommeil), traceur, clôtures virtuelles : tout ce que l'intégration Tractive officielle ne montre pas | ![v](https://img.shields.io/github/v/release/Dujonkev/tractive-plus?label=) | [💬](https://forum.hacf.fr/t/83210) |
+| 🌴🚌 | **[Palm Bus](https://github.com/Dujonkev/palmbus)** <br><sub>⭐ Marketplace officiel</sub> | Bus de Cannes Pays de Lérins en temps réel : prochains passages, « Partir dans », dernier bus, bus sur la carte | ![v](https://img.shields.io/github/v/release/Dujonkev/palmbus?label=) | [💬](https://forum.hacf.fr/t/84279) |
+| 🔥 | **[Gilet chauffant](https://github.com/Dujonkev/heating-vest)** <br><sub>⭐ Marketplace officiel</sub> | Gilet chauffant Bluetooth piloté en local via un ESP32, chauffe auto au départ du scooter | ![v](https://img.shields.io/github/v/release/Dujonkev/heating-vest?label=) | [💬](https://forum.hacf.fr/t/86349) |
+| 📡 | **[SFR Box Plus](https://github.com/Dujonkev/sfr-box-plus)** | Box SFR en local : appairage par bouton WPS, appareils connectés, coupures internet, Wi-Fi | ![v](https://img.shields.io/github/v/release/Dujonkev/sfr-box-plus?label=) | [💬](https://forum.hacf.fr/t/86344) |
+| 🎒 | **[Sac à dos LED](https://github.com/Dujonkev/loy-backpack)** | Notifications Home Assistant sur l'écran 64×64 des sacs LOY SPACE : texte, GIF, météo, clignotants | ![v](https://img.shields.io/github/v/release/Dujonkev/loy-backpack?label=) | [💬](https://forum.hacf.fr/t/86347) |
+| 💡 | **[Light Sync Plus](https://github.com/Dujonkev/light-sync-plus)** | Toutes les lumières synchronisées : synchro écran TV/PC, ambiances, alerte lumineuse, réveil | ![v](https://img.shields.io/github/v/release/Dujonkev/light-sync-plus?label=) | [💬](https://forum.hacf.fr/t/86725) |
+| 🛵 | **[Ma tournée](https://github.com/Dujonkev/ma-tournee)** | Tournées de livraison en scooter : km, temps dehors, livraisons, énergie, historique, et son appli Android pour noter chaque arrêt | ![v](https://img.shields.io/github/v/release/Dujonkev/ma-tournee?label=) | [💬](https://forum.hacf.fr/t/86726) |
 
-Toutes s'installent avec [HACS](https://hacs.xyz), se configurent depuis l'interface, et viennent avec une carte de tableau de bord prête à l'emploi et des blueprints.
+Toutes s'installent depuis le **Marketplace** de Home Assistant (**Paramètres → Marketplace** : cherche-les, ou **Ajouter grâce à un lien** pour celles pas encore dans la liste officielle), se configurent depuis l'interface, et viennent avec une carte de tableau de bord prête à l'emploi et des blueprints.
+
+📱 **Deux applis Android** les accompagnent : **Pet Manager** (promenades, besoins géolocalisés, soins) et **Ma tournée** (démarrer / terminer une tournée, arrêts avec position, pourboires, historique). L'APK est joint aux releases.
 
 ## ✨ Ce que j'aime faire
 
