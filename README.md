@@ -28,9 +28,20 @@
 | 💡 | **[Light Sync Plus](https://github.com/Dujonkev/light-sync-plus)** | Toutes les lumières synchronisées : synchro écran TV/PC, ambiances, alerte lumineuse, réveil | ![v](https://img.shields.io/github/v/release/Dujonkev/light-sync-plus?label=) | [💬](https://forum.hacf.fr/t/86725) |
 | 🛵 | **[Ma tournée](https://github.com/Dujonkev/ma-tournee)** | Tournées de livraison en scooter : km, temps dehors, livraisons, énergie, historique, et son appli Android pour noter chaque arrêt | ![v](https://img.shields.io/github/v/release/Dujonkev/ma-tournee?label=) | [💬](https://forum.hacf.fr/t/86726) |
 
-Toutes s'installent depuis le **Marketplace** de Home Assistant (**Paramètres → Marketplace** : cherche-les, ou **Ajouter grâce à un lien** pour celles pas encore dans la liste officielle), se configurent depuis l'interface, et viennent avec une carte de tableau de bord prête à l'emploi et des blueprints.
+Toutes s'installent depuis le **Marketplace** de Home Assistant (**Paramètres → Marketplace** : cherche-les, ou **Ajouter grâce à un lien** pour celles pas encore dans la liste officielle), se configurent depuis l'interface, et viennent avec une carte de tableau de bord prête à l'emploi (la plupart aussi avec des blueprints).
 
-📱 **Deux applis Android** les accompagnent : **Pet Manager** (promenades, besoins géolocalisés, soins) et **Ma tournée** (démarrer / terminer une tournée, arrêts avec position, pourboires, historique). L'APK est joint aux releases.
+## 📱 Mes applis Android
+
+| | Appli | Ce qu'elle fait | Télécharger |
+|:-:|---|---|:-:|
+| 🐾 | **Pet Manager** | Promenades avec pipi/caca géolocalisés, poids, repas, eau, soins, journal | [📥 APK](https://github.com/Dujonkev/pet-manager-home-assistant/releases/latest) |
+| 🛵 | **Ma tournée** | Démarrer / terminer une tournée, arrêts avec position, pourboires, historique, export CSV | [📥 APK](https://github.com/Dujonkev/ma-tournee/releases/latest) |
+
+Elles se connectent à ton Home Assistant avec un jeton d'accès longue durée. L'APK est joint à chaque release (fichier `.apk` dans les *Assets*).
+
+## 🧰 Autres dépôts
+
+- 🔔 **[Ava Scenes](https://github.com/Dujonkev/ava-scenes)** : mes scènes de notification en français pour l'appli [Ava Pro](https://github.com/knoop7/Ava-Pro) (fumée, fuite, porte ouverte, arrivées…).
 
 ## ✨ Ce que j'aime faire
 
