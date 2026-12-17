@@ -46,7 +46,7 @@ Elles se connectent à ton Home Assistant avec un jeton d'accès longue durée. 
 
 ## 🧰 Autres dépôts
 
-- 🔔 **[Ava Scenes](https://github.com/Dujonkev/ava-scenes)** : mes scènes de notification en français pour l'appli [Ava Pro](https://github.com/knoop7/Ava-Pro) (fumée, fuite, porte ouverte, arrivées…).
+- 🔔 **[Ava Scenes](https://github.com/Dujonkev/ava-scenes)** : mes scènes de notification en français pour l'appli [Ava Pro](https://github.com/knoop7/Ava-Pro) (24 scènes : fumée, fuite, interphone, météo, tournées, bus, Django…).
 
 ## ✨ Ce que j'aime faire
 
