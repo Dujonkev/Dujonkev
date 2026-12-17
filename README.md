@@ -13,6 +13,10 @@
   <img src="https://img.shields.io/badge/📍-Côte%20d'Azur-orange" alt="Côte d'Azur">
 </p>
 
+<p align="center">
+  <img src="images/apercu-home-assistant.png" alt="Aperçu de mes cartes Home Assistant : Pet Manager, Palm Bus et Ma tournée" width="900">
+</p>
+
 ---
 
 ## 🧩 Mes intégrations Home Assistant
