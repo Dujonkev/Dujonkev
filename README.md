@@ -8,7 +8,7 @@
 <p align="center">
   <a href="https://forum.hacf.fr/u/django06/activity"><img src="https://img.shields.io/badge/Forum-HACF-41BDF5?logo=homeassistant&logoColor=white" alt="Forum HACF"></a>
   <img src="https://img.shields.io/badge/Home%20Assistant-intégrations-18BCF2?logo=homeassistant&logoColor=white" alt="Home Assistant">
-  <img src="https://img.shields.io/badge/Marketplace-8%20int%C3%A9grations%20%C2%B7%203%20officielles-41BDF5" alt="Marketplace : 8 intégrations, 3 officielles">
+  <img src="https://img.shields.io/badge/Marketplace-9%20int%C3%A9grations%20%C2%B7%203%20officielles-41BDF5" alt="Marketplace : 9 intégrations, 3 officielles">
   <img src="https://img.shields.io/badge/Android-2%20applis-3DDC84?logo=android&logoColor=white" alt="2 applis Android">
   <img src="https://img.shields.io/badge/📍-Côte%20d'Azur-orange" alt="Côte d'Azur">
 </p>
