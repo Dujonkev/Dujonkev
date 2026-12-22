@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  <img src="images/apercu-home-assistant.png" alt="Aperçu de mes cartes Home Assistant : Pet Manager, Palm Bus et Ma tournée" width="900">
+  <img src="images/apercu-home-assistant.png" alt="Aperçu des cartes de mes neuf intégrations Home Assistant" width="900">
 </p>
 
 ---
@@ -29,23 +29,24 @@
 | 🔥 | **[Gilet chauffant](https://github.com/Dujonkev/heating-vest)** <br><sub>⭐ Marketplace officiel</sub> | Gilet chauffant Bluetooth piloté en local via un ESP32, chauffe auto au départ du scooter, thermostat et boost | ![v](https://img.shields.io/github/v/release/Dujonkev/heating-vest?label=) | [💬](https://forum.hacf.fr/t/86349) |
 | 📡 | **[SFR Box Plus](https://github.com/Dujonkev/sfr-box-plus)** | Box SFR en local : appairage par bouton WPS, appareils connectés, coupures internet, Wi-Fi, alerte nouvel appareil | ![v](https://img.shields.io/github/v/release/Dujonkev/sfr-box-plus?label=) | [💬](https://forum.hacf.fr/t/86344) |
 | 🎒 | **[Sac à dos LED](https://github.com/Dujonkev/loy-backpack)** | Notifications Home Assistant sur l'écran 64×64 des sacs LOY SPACE : texte, GIF, icônes pixel-art, image de la sonnette, météo, clignotants | ![v](https://img.shields.io/github/v/release/Dujonkev/loy-backpack?label=) | [💬](https://forum.hacf.fr/t/86347) |
-| 💡 | **[Light Sync Plus](https://github.com/Dujonkev/light-sync-plus)** | Toutes les lumières synchronisées : synchro écran TV/PC, ambiances, alerte lumineuse, réveil progressif, carte Lovelace | ![v](https://img.shields.io/github/v/release/Dujonkev/light-sync-plus?label=) | [💬](https://forum.hacf.fr/t/86725) |
+| 💡 | **[Light Sync Plus](https://github.com/Dujonkev/light-sync-plus)** | Toutes les lumières synchronisées : synchro écran TV/PC, ambiances, alerte lumineuse, réveil progressif, extinction douce, carte Lovelace | ![v](https://img.shields.io/github/v/release/Dujonkev/light-sync-plus?label=) | [💬](https://forum.hacf.fr/t/86725) |
 | 🛵 | **[Ma tournée](https://github.com/Dujonkev/ma-tournee)** | Tournées de livraison en scooter : km, temps dehors, livraisons, énergie, historique, et son appli Android pour noter chaque arrêt | ![v](https://img.shields.io/github/v/release/Dujonkev/ma-tournee?label=) | [💬](https://forum.hacf.fr/t/86726) |
 | 📹 | **[Comelit Intercom](https://github.com/Dujonkev/home_assistant_comelit_intercom)** <br><sub>fork de [jorgefspereira](https://github.com/jorgefspereira/home_assistant_comelit_intercom)</sub> | Visiophone Comelit ViP : caméra de l'entrée, ouverture de porte, sonnette, « Dernier visiteur », photo + clip vidéo envoyés sur le téléphone à chaque appel | ![v](https://img.shields.io/github/v/release/Dujonkev/home_assistant_comelit_intercom?label=) | [💬](https://forum.hacf.fr/t/86781) |
 
 ### 🆕 Quoi de neuf (22 décembre 2026)
 
-Grosse mise à jour de **toutes** les intégrations : plus fiables, normes Home Assistant 2026, icônes et textes français/anglais complets, et beaucoup de nouveautés. Le détail est dans le journal des versions de chaque dépôt et sur [le forum](https://forum.hacf.fr/u/django06/activity/topics).
+**Chaque intégration a maintenant sa carte de tableau de bord**, chargée automatiquement, en thème clair ou sombre. Le détail est dans le journal des versions de chaque dépôt et sur [le forum](https://forum.hacf.fr/u/django06/activity/topics).
 
-- 🐾 **Pet Manager 0.9** : calendrier des soins, boutons promenade/pipi/caca, rapport vétérinaire, carte v2, **photo de l'animal dans l'appli Android**
-- 🐶 **Tractive Plus 0.7** : traceur GPS, photo de l'animal, sommeil, objectif d'activité, LED, buzzer et suivi en direct
-- 🌴🚌 **Palm Bus 1.10** : carte interactive refaite, retard du prochain bus, perturbations, bus atteignables à pied
-- 🔥 **Gilet chauffant 0.7** : thermostat, boost 60 °C, batterie estimée
-- 📡 **SFR Box Plus 0.5** : nouveaux capteurs, intervalle réglable, appairage WPS plus tard
-- 🎒 **Sac à dos LED 1.5** : carte Lovelace, aperçu de l'écran, images, GIF et icônes pixel-art
-- 💡 **Light Sync Plus 1.3** : réveil lumineux progressif, carte Lovelace, température circadienne
-- 🛵 **Ma tournée 1.6** : carte Lovelace, export GPX, nouvelles statistiques, appli hors ligne
-- 📹 **Comelit Intercom 0.4** : image « Dernier visiteur », clip MP4, sonnette déclenchable par raccourci
+- 🐾 **Pet Manager 0.10** : carte modernisée, dernier repas et temps de promenade du jour
+- 🐶 **Tractive Plus 0.8** : carte dédiée, distance et direction depuis la maison
+- 🌴🚌 **Palm Bus 1.11** : panneau des horaires façon arrêt de bus, capteur « C'est le moment de partir »
+- 🔥 **Gilet chauffant 0.8** : carte dédiée, autonomie estimée selon le niveau
+- 📡 **SFR Box Plus 0.6** : carte dédiée, disponibilité d'internet sur 7 jours
+- 🎒 **Sac à dos LED 1.6** : compte à rebours, icônes de Noël, carte refaite, correction de l'erreur 0x36
+- 💡 **Light Sync Plus 1.4** : extinction douce, ambiances Noël, Coucher de soleil et Océan
+- 🛵 **Ma tournée 1.7** : objectifs du jour en pourboires et en arrêts, carte refaite
+- 📹 **Comelit Intercom 0.5** : carte dédiée et journal des appels
+- 📱 **Applis Android Pet Manager et Ma tournée 2.0** : nouveau design, plans, statistiques et notifications
 
 Toutes s'installent depuis le **Marketplace** de Home Assistant (**Paramètres → Marketplace** : cherche-les, ou **Ajouter grâce à un lien** pour celles pas encore dans la liste officielle), se configurent depuis l'interface, et la plupart viennent avec une carte de tableau de bord prête à l'emploi et des blueprints.
 
@@ -61,8 +62,8 @@ Je participe au [concours de Noël de la communauté HACF](https://www.hacf.fr/c
 
 | | Appli | Ce qu'elle fait | Télécharger |
 |:-:|---|---|:-:|
-| 🐾 | **Pet Manager** | Photo de l'animal, promenades avec pipi/caca géolocalisés, poids, repas, eau, soins, journal, hors ligne | [📥 APK](https://github.com/Dujonkev/pet-manager-home-assistant/releases/latest) |
-| 🛵 | **Ma tournée** | Démarrer / terminer une tournée, arrêts avec position, pourboires, historique, export CSV, hors ligne | [📥 APK](https://github.com/Dujonkev/ma-tournee/releases/latest) |
+| 🐾 | **Pet Manager** | Promenades avec plan et pipi/caca géolocalisés, santé et courbe de poids, statistiques, journal, notification de promenade, hors ligne | [📥 APK](https://github.com/Dujonkev/pet-manager-home-assistant/releases/latest) |
+| 🛵 | **Ma tournée** | Livraison express, plan de la tournée, objectif du jour, statistiques, clients, export CSV et GPX, hors ligne | [📥 APK](https://github.com/Dujonkev/ma-tournee/releases/latest) |
 
 Elles se connectent à ton Home Assistant avec un jeton d'accès longue durée. L'APK est joint à chaque release (fichier `.apk` dans les *Assets*).
 
