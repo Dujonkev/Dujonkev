@@ -1,41 +1,91 @@
-<h1 align="center">👋 Salut, moi c'est Kévin (MrDjango)</h1>
-
 <p align="center">
-  <b>Livreur le jour, domoticien la nuit 🛵🏠</b><br>
-  Je crée des intégrations <b>Home Assistant</b> 100 % en français, pensées pour la vraie vie : mes animaux, mon scooter, mes bus, ma box, mes lumières, mon interphone et mes gadgets Bluetooth.
+  <a href="https://dujonkev.github.io/mr-django-domotic/">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="images/banniere-nuit.png">
+      <img src="images/banniere-jour.png" alt="Mr Django : livreur le jour, domoticien la nuit" width="100%">
+    </picture>
+  </a>
 </p>
 
-<p align="center">
-  <a href="https://dujonkev.github.io/mr-django-domotic/"><img src="https://img.shields.io/badge/🌐%20Mon%20site-tutos%20pas%20à%20pas-FFD21F" alt="Mon site : tutos pas à pas"></a>
-  <a href="https://buymeacoffee.com/mrdjango"><img src="https://img.shields.io/badge/M'offrir%20un%20café-FF813F?logo=buymeacoffee&logoColor=white" alt="M'offrir un café"></a>
-  <a href="https://forum.hacf.fr/u/django06/activity"><img src="https://img.shields.io/badge/Forum-HACF-41BDF5?logo=homeassistant&logoColor=white" alt="Forum HACF"></a>
-  <img src="https://img.shields.io/badge/Home%20Assistant-intégrations-18BCF2?logo=homeassistant&logoColor=white" alt="Home Assistant">
-  <img src="https://img.shields.io/badge/Marketplace-9%20int%C3%A9grations%20%C2%B7%203%20officielles-41BDF5" alt="Marketplace : 9 intégrations, 3 officielles">
-  <img src="https://img.shields.io/badge/Android-2%20applis-3DDC84?logo=android&logoColor=white" alt="2 applis Android">
-  <img src="https://img.shields.io/badge/📍-Côte%20d'Azur-orange" alt="Côte d'Azur">
-</p>
+Salut, moi c'est **Kévin** 👋 Je crée des intégrations **Home Assistant** en français, gratuites et pensées pour la vraie vie : mes bus, mes animaux, mon scooter, ma box, mes lumières, mon interphone et mes gadgets Bluetooth.
 
 <p align="center">
-  <img src="images/apercu-home-assistant.png" alt="Aperçu des cartes de mes neuf intégrations Home Assistant" width="900">
+  <a href="https://dujonkev.github.io/mr-django-domotic/"><img src="https://img.shields.io/badge/Mon%20site-tous%20les%20tutos-FFD21F?style=for-the-badge&labelColor=14213D" alt="Mon site avec tous les tutos"></a>
+  <a href="https://dujonkev.github.io/mr-django-domotic/installer-home-assistant.html"><img src="https://img.shields.io/badge/D%C3%A9buter-installer%20Home%20Assistant-18BCF2?style=for-the-badge&labelColor=14213D&logo=homeassistant&logoColor=white" alt="Installer Home Assistant"></a>
+  <a href="https://buymeacoffee.com/mrdjango"><img src="https://img.shields.io/badge/M'offrir%20un%20caf%C3%A9-FF813F?style=for-the-badge&logo=buymeacoffee&logoColor=white" alt="M'offrir un café"></a>
 </p>
 
----
+## 🧩 Mes 9 intégrations
 
-## 🧩 Mes intégrations Home Assistant
+Clique sur une tuile pour ouvrir son tuto pas à pas.
 
-| | Intégration | Ce qu'elle fait | Version | Forum |
-|:-:|---|---|:-:|:-:|
-| 🐾 | **[Pet Manager](https://github.com/Dujonkev/pet-manager-home-assistant)** | Carnet de santé et de vie des animaux : soins avec rappels, promenades, pipi/caca 💧💩 sur la carte, calendrier des soins, rapport véto, carte Lovelace et appli Android avec la photo de l'animal | ![v](https://img.shields.io/github/v/release/Dujonkev/pet-manager-home-assistant?label=) | [💬](https://forum.hacf.fr/t/86724) |
-| 🐶 | **[Tractive Plus](https://github.com/Dujonkev/tractive-plus)** <br><sub>⭐ Marketplace officiel</sub> | Santé (cœur, respiration, sommeil), traceur, clôtures virtuelles : tout ce que l'intégration Tractive officielle ne montre pas | ![v](https://img.shields.io/github/v/release/Dujonkev/tractive-plus?label=) | [💬](https://forum.hacf.fr/t/83210) |
-| 🌴🚌 | **[Palm Bus](https://github.com/Dujonkev/palmbus)** <br><sub>⭐ Marketplace officiel</sub> | Bus de Cannes Pays de Lérins en temps réel : prochains passages, « Partir dans », dernier bus, retards et perturbations, carte interactive du réseau | ![v](https://img.shields.io/github/v/release/Dujonkev/palmbus?label=) | [💬](https://forum.hacf.fr/t/84279) |
-| 🔥 | **[Gilet chauffant](https://github.com/Dujonkev/heating-vest)** <br><sub>⭐ Marketplace officiel</sub> | Gilet chauffant Bluetooth piloté en local via un ESP32, chauffe auto au départ du scooter, thermostat et boost | ![v](https://img.shields.io/github/v/release/Dujonkev/heating-vest?label=) | [💬](https://forum.hacf.fr/t/86349) |
-| 📡 | **[SFR Box Plus](https://github.com/Dujonkev/sfr-box-plus)** | Box SFR en local : appairage par bouton WPS, appareils connectés, coupures internet, Wi-Fi, alerte nouvel appareil | ![v](https://img.shields.io/github/v/release/Dujonkev/sfr-box-plus?label=) | [💬](https://forum.hacf.fr/t/86344) |
-| 🎒 | **[Sac à dos LED](https://github.com/Dujonkev/loy-backpack)** | Notifications Home Assistant sur l'écran 64×64 des sacs LOY SPACE : texte, GIF, icônes pixel-art, image de la sonnette, météo, clignotants | ![v](https://img.shields.io/github/v/release/Dujonkev/loy-backpack?label=) | [💬](https://forum.hacf.fr/t/86347) |
-| 💡 | **[Light Sync Plus](https://github.com/Dujonkev/light-sync-plus)** | Toutes les lumières synchronisées : synchro écran TV/PC, ambiances, alerte lumineuse, réveil progressif, extinction douce, carte Lovelace | ![v](https://img.shields.io/github/v/release/Dujonkev/light-sync-plus?label=) | [💬](https://forum.hacf.fr/t/86725) |
-| 🛵 | **[Ma tournée](https://github.com/Dujonkev/ma-tournee)** | Tournées de livraison en scooter : km, temps dehors, livraisons, énergie, historique, et son appli Android pour noter chaque arrêt | ![v](https://img.shields.io/github/v/release/Dujonkev/ma-tournee?label=) | [💬](https://forum.hacf.fr/t/86726) |
-| 📹 | **[Comelit Intercom](https://github.com/Dujonkev/home_assistant_comelit_intercom)** <br><sub>fork de [jorgefspereira](https://github.com/jorgefspereira/home_assistant_comelit_intercom)</sub> | Visiophone Comelit ViP : caméra de l'entrée, ouverture de porte, sonnette, « Dernier visiteur », photo + clip vidéo envoyés sur le téléphone à chaque appel | ![v](https://img.shields.io/github/v/release/Dujonkev/home_assistant_comelit_intercom?label=) | [💬](https://forum.hacf.fr/t/86781) |
+<table>
+<tr>
+<td width="33%" valign="top" align="center">
+<a href="https://dujonkev.github.io/mr-django-domotic/palmbus.html"><img src="images/palmbus.png" alt="Palm Bus" width="100%"></a><br>
+Bus de Cannes en temps réel, « Partir dans », dernier bus et plan du réseau<br><br>
+<b><a href="https://dujonkev.github.io/mr-django-domotic/palmbus.html">Tuto</a></b> · <a href="https://github.com/Dujonkev/palmbus">Code</a> · <a href="https://forum.hacf.fr/t/84279">Forum</a><br>
+<img src="https://img.shields.io/github/v/release/Dujonkev/palmbus?label=version&color=0b5fa5" alt="Dernière version"><sub> · ⭐ officielle</sub>
+</td>
+<td width="33%" valign="top" align="center">
+<a href="https://dujonkev.github.io/mr-django-domotic/tractive-plus.html"><img src="images/tractive-plus.png" alt="Tractive Plus" width="100%"></a><br>
+Santé, sommeil, clôtures virtuelles et commandes du collier<br><br>
+<b><a href="https://dujonkev.github.io/mr-django-domotic/tractive-plus.html">Tuto</a></b> · <a href="https://github.com/Dujonkev/tractive-plus">Code</a> · <a href="https://forum.hacf.fr/t/83210">Forum</a><br>
+<img src="https://img.shields.io/github/v/release/Dujonkev/tractive-plus?label=version&color=0b5fa5" alt="Dernière version"><sub> · ⭐ officielle</sub>
+</td>
+<td width="33%" valign="top" align="center">
+<a href="https://dujonkev.github.io/mr-django-domotic/gilet-chauffant.html"><img src="images/gilet-chauffant.png" alt="Gilet chauffant" width="100%"></a><br>
+Gilet Bluetooth piloté en local, chauffe auto au départ du scooter<br><br>
+<b><a href="https://dujonkev.github.io/mr-django-domotic/gilet-chauffant.html">Tuto</a></b> · <a href="https://github.com/Dujonkev/heating-vest">Code</a> · <a href="https://forum.hacf.fr/t/86349">Forum</a><br>
+<img src="https://img.shields.io/github/v/release/Dujonkev/heating-vest?label=version&color=0b5fa5" alt="Dernière version"><sub> · ⭐ officielle</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top" align="center">
+<a href="https://dujonkev.github.io/mr-django-domotic/pet-manager.html"><img src="images/pet-manager.png" alt="Pet Manager" width="100%"></a><br>
+Soins avec rappels, promenades, poids et résumé véto<br><br>
+<b><a href="https://dujonkev.github.io/mr-django-domotic/pet-manager.html">Tuto</a></b> · <a href="https://github.com/Dujonkev/pet-manager-home-assistant">Code</a> · <a href="https://forum.hacf.fr/t/86724">Forum</a><br>
+<img src="https://img.shields.io/github/v/release/Dujonkev/pet-manager-home-assistant?label=version&color=0b5fa5" alt="Dernière version"><sub></sub>
+</td>
+<td width="33%" valign="top" align="center">
+<a href="https://dujonkev.github.io/mr-django-domotic/ma-tournee.html"><img src="images/ma-tournee.png" alt="Ma tournée" width="100%"></a><br>
+Km, arrêts, pourboires et énergie, sans rien toucher<br><br>
+<b><a href="https://dujonkev.github.io/mr-django-domotic/ma-tournee.html">Tuto</a></b> · <a href="https://github.com/Dujonkev/ma-tournee">Code</a> · <a href="https://forum.hacf.fr/t/86726">Forum</a><br>
+<img src="https://img.shields.io/github/v/release/Dujonkev/ma-tournee?label=version&color=0b5fa5" alt="Dernière version"><sub></sub>
+</td>
+<td width="33%" valign="top" align="center">
+<a href="https://dujonkev.github.io/mr-django-domotic/sac-led.html"><img src="images/sac-led.png" alt="Sac à dos LED" width="100%"></a><br>
+Notifications, GIF et météo sur un écran 64×64<br><br>
+<b><a href="https://dujonkev.github.io/mr-django-domotic/sac-led.html">Tuto</a></b> · <a href="https://github.com/Dujonkev/loy-backpack">Code</a> · <a href="https://forum.hacf.fr/t/86347">Forum</a><br>
+<img src="https://img.shields.io/github/v/release/Dujonkev/loy-backpack?label=version&color=0b5fa5" alt="Dernière version"><sub></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top" align="center">
+<a href="https://dujonkev.github.io/mr-django-domotic/sfr-box-plus.html"><img src="images/sfr-box-plus.png" alt="SFR Box Plus" width="100%"></a><br>
+Appareils, coupures internet et Wi-Fi, par bouton WPS<br><br>
+<b><a href="https://dujonkev.github.io/mr-django-domotic/sfr-box-plus.html">Tuto</a></b> · <a href="https://github.com/Dujonkev/sfr-box-plus">Code</a> · <a href="https://forum.hacf.fr/t/86344">Forum</a><br>
+<img src="https://img.shields.io/github/v/release/Dujonkev/sfr-box-plus?label=version&color=0b5fa5" alt="Dernière version"><sub></sub>
+</td>
+<td width="33%" valign="top" align="center">
+<a href="https://dujonkev.github.io/mr-django-domotic/light-sync-plus.html"><img src="images/light-sync-plus.png" alt="Light Sync Plus" width="100%"></a><br>
+Synchro TV et PC, ambiances, réveil et alertes<br><br>
+<b><a href="https://dujonkev.github.io/mr-django-domotic/light-sync-plus.html">Tuto</a></b> · <a href="https://github.com/Dujonkev/light-sync-plus">Code</a> · <a href="https://forum.hacf.fr/t/86725">Forum</a><br>
+<img src="https://img.shields.io/github/v/release/Dujonkev/light-sync-plus?label=version&color=0b5fa5" alt="Dernière version"><sub></sub>
+</td>
+<td width="33%" valign="top" align="center">
+<a href="https://dujonkev.github.io/mr-django-domotic/comelit-intercom.html"><img src="images/comelit-intercom.png" alt="Comelit Intercom" width="100%"></a><br>
+Caméra, ouverture de porte, sonnette et dernier visiteur<br><sub>fork de <a href="https://github.com/jorgefspereira/home_assistant_comelit_intercom">jorgefspereira</a></sub><br><br>
+<b><a href="https://dujonkev.github.io/mr-django-domotic/comelit-intercom.html">Tuto</a></b> · <a href="https://github.com/Dujonkev/home_assistant_comelit_intercom">Code</a> · <a href="https://forum.hacf.fr/t/86781">Forum</a><br>
+<img src="https://img.shields.io/github/v/release/Dujonkev/home_assistant_comelit_intercom?label=version&color=0b5fa5" alt="Dernière version"><sub></sub>
+</td>
+</tr>
+</table>
 
-### 🆕 Quoi de neuf (22 décembre 2026)
+Toutes s'installent depuis **Paramètres → Marketplace** dans Home Assistant : cherche les intégrations ⭐ officielles par leur nom, et utilise **Ajouter grâce à un lien** pour les autres.
+
+<details>
+<summary><b>🆕 Quoi de neuf (22 décembre 2026)</b></summary>
 
 **Chaque intégration a maintenant sa carte de tableau de bord**, chargée automatiquement, en thème clair ou sombre. Le détail est dans le journal des versions de chaque dépôt et sur [le forum](https://forum.hacf.fr/u/django06/activity/topics).
 
@@ -50,15 +100,7 @@
 - 📹 **Comelit Intercom 0.5** : carte dédiée et journal des appels
 - 📱 **Applis Android Pet Manager et Ma tournée 2.0** : nouveau design, plans, statistiques et notifications
 
-Toutes s'installent depuis le **Marketplace** de Home Assistant (**Paramètres → Marketplace** : cherche-les, ou **Ajouter grâce à un lien** pour celles pas encore dans la liste officielle), se configurent depuis l'interface, et la plupart viennent avec une carte de tableau de bord prête à l'emploi et des blueprints.
-
-## 🎄 Concours HACF Noël Vert 2026
-
-Je participe au [concours de Noël de la communauté HACF](https://www.hacf.fr/concours-hacf-noel-vert-2026/) avec mon **sac à dos LED** qui affiche les notifications de Home Assistant. Le vote de la communauté a lieu du 11 au 24 janvier 2027 dans la [catégorie Concours du forum](https://forum.hacf.fr/c/155) 🎅
-
-<p align="center">
-  <img src="images/concours-noel-2026.png" alt="Mon sac à dos LED × Home Assistant : sapin de Noël pixel-art sur l'écran 64×64" width="700">
-</p>
+</details>
 
 ## 📱 Mes applis Android
 
@@ -69,16 +111,17 @@ Je participe au [concours de Noël de la communauté HACF](https://www.hacf.fr/c
 
 Elles se connectent à ton Home Assistant avec un jeton d'accès longue durée. L'APK est joint à chaque release (fichier `.apk` dans les *Assets*).
 
+## 🎄 Concours HACF Noël Vert 2026
+
+Mon sac à dos LED participe au [concours de Noël de la communauté HACF](https://www.hacf.fr/concours-hacf-noel-vert-2026/). Le vote a lieu du 11 au 24 janvier 2027 dans la [catégorie Concours du forum](https://forum.hacf.fr/c/155) 🎅
+
+<p align="center">
+  <a href="https://forum.hacf.fr/c/155"><img src="images/concours-noel-2026.png" alt="Mon sac à dos LED affiche un sapin de Noël en pixel-art" width="620"></a>
+</p>
+
 ## 🧰 Autres dépôts
 
 - 🔔 **[Ava Scenes](https://github.com/Dujonkev/ava-scenes)** : mes scènes de notification en français pour l'appli [Ava Pro](https://github.com/knoop7/Ava-Pro) (24 scènes : fumée, fuite, interphone, météo, tournées, bus, Django…).
-
-## ✨ Ce que j'aime faire
-
-- 🏡 **Domotique locale** : Home Assistant OS, Zigbee2MQTT, ESPHome, proxys Bluetooth
-- 📹 **Vidéosurveillance** : Frigate avec détection sur GPU
-- 🐳 **Auto-hébergement** : Docker, serveurs Linux
-- 🔍 **Rétro-ingénierie Bluetooth** d'objets du quotidien pour les rendre pilotables
 
 ## 🛠️ Outils
 
@@ -93,12 +136,9 @@ Elles se connectent à ton Home Assistant avec un jeton d'accès longue durée. 
   <img src="https://img.shields.io/badge/Android-3DDC84?logo=android&logoColor=white" alt="Android">
 </p>
 
-## ☕ Me soutenir
+## 💬 Me contacter, me soutenir
 
-Mes intégrations et mes tutos sont gratuits. Si l'un d'eux t'a rendu service, tu peux **[m'offrir un café](https://buymeacoffee.com/mrdjango)**. Merci !
-
-## 💬 Me contacter
-
-Un bug, une idée, un appareil à intégrer ? Ouvre une **issue** sur le dépôt concerné ou écris-moi sur le **[forum HACF](https://forum.hacf.fr/c/decouverte-de-home-assistant/integration/61)**.
+- **Un bug, une idée, un appareil à intégrer ?** Ouvre une *issue* sur le dépôt concerné ou écris-moi sur le [forum HACF](https://forum.hacf.fr/u/django06).
+- **Une intégration t'a rendu service ?** Tu peux [m'offrir un café](https://buymeacoffee.com/mrdjango) ☕ Merci !
 
 <p align="center"><sub>Projets perso, non affiliés aux marques citées. Merci à la communauté Home Assistant 💙</sub></p>
