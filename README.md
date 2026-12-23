@@ -6,6 +6,8 @@
 </p>
 
 <p align="center">
+  <a href="https://dujonkev.github.io/mr-django-domotic/"><img src="https://img.shields.io/badge/🌐%20Mon%20site-tutos%20pas%20à%20pas-FFD21F" alt="Mon site : tutos pas à pas"></a>
+  <a href="https://buymeacoffee.com/mrdjango"><img src="https://img.shields.io/badge/M'offrir%20un%20café-FF813F?logo=buymeacoffee&logoColor=white" alt="M'offrir un café"></a>
   <a href="https://forum.hacf.fr/u/django06/activity"><img src="https://img.shields.io/badge/Forum-HACF-41BDF5?logo=homeassistant&logoColor=white" alt="Forum HACF"></a>
   <img src="https://img.shields.io/badge/Home%20Assistant-intégrations-18BCF2?logo=homeassistant&logoColor=white" alt="Home Assistant">
   <img src="https://img.shields.io/badge/Marketplace-9%20int%C3%A9grations%20%C2%B7%203%20officielles-41BDF5" alt="Marketplace : 9 intégrations, 3 officielles">
@@ -90,6 +92,10 @@ Elles se connectent à ton Home Assistant avec un jeton d'accès longue durée. 
   <img src="https://img.shields.io/badge/Linux-FCC624?logo=linux&logoColor=black" alt="Linux">
   <img src="https://img.shields.io/badge/Android-3DDC84?logo=android&logoColor=white" alt="Android">
 </p>
+
+## ☕ Me soutenir
+
+Mes intégrations et mes tutos sont gratuits. Si l'un d'eux t'a rendu service, tu peux **[m'offrir un café](https://buymeacoffee.com/mrdjango)**. Merci !
 
 ## 💬 Me contacter
 
