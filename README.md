@@ -105,7 +105,9 @@ Toutes s'installent depuis **Paramètres → Marketplace** dans Home Assistant :
 
 - 🧊 **Frigo Guard 1.1** : durée et vitesse du réchauffement, humidité, pile du capteur, pause cuisine, conseil de réglage et carte dédiée
 - 🔇 **Capteur Watch 1.0** : capteurs figés, sans état ou à pile faible, blueprint d'alerte
-- 📱 **Applis Android 2.1** : trois widgets pour l'écran d'accueil et une nouvelle icône, pour Pet Manager 0.11 et Ma tournée 1.8
+- 🐾 **Pet Manager 0.12** : lien avec le collier Tractive Plus, suivi en direct automatique et carte en direct pendant la promenade
+- 🛵 **Ma tournée 1.9** : import et synchronisation des contacts du téléphone, suppression de plusieurs clients d'un coup
+- 📱 **Applis Android 2.2** : ces nouveautés, plus trois widgets chacune et une nouvelle icône
 - 🌴🚌 **Palm Bus 1.11.1** : au terminus, un bus à quai n'est plus annoncé « maintenant » pour ses départs suivants
 - 🐾 **Pet Manager 0.10.3** : les repères de promenade affichent l'heure à la seconde
 
@@ -130,8 +132,8 @@ Toutes s'installent depuis **Paramètres → Marketplace** dans Home Assistant :
 
 | | Appli | Ce qu'elle fait | Télécharger |
 |:-:|---|---|:-:|
-| 🐾 | **Pet Manager** | Promenades avec plan et pipi/caca géolocalisés, santé et courbe de poids, statistiques, journal, notification de promenade, hors ligne | [📥 APK](https://github.com/Dujonkev/pet-manager-home-assistant/releases/latest) |
-| 🛵 | **Ma tournée** | Livraison express, plan de la tournée, objectif du jour, statistiques, clients, export CSV et GPX, hors ligne | [📥 APK](https://github.com/Dujonkev/ma-tournee/releases/latest) |
+| 🐾 | **Pet Manager** | Carte en direct avec ta position et le collier, pipi/caca géolocalisés, santé et courbe de poids, statistiques, trois widgets, hors ligne | [📥 APK](https://github.com/Dujonkev/pet-manager-home-assistant/releases/latest) |
+| 🛵 | **Ma tournée** | Livraison express, plan de la tournée, objectif du jour, clients synchronisés avec les contacts, trois widgets, export CSV et GPX, hors ligne | [📥 APK](https://github.com/Dujonkev/ma-tournee/releases/latest) |
 
 Elles se connectent à ton Home Assistant avec un jeton d'accès longue durée. L'APK est joint à chaque release (fichier `.apk` dans les *Assets*).
 
