@@ -108,6 +108,7 @@ Toutes s'installent depuis **Paramètres → Marketplace** dans Home Assistant :
 - 🐾 **Pet Manager 0.12** : lien avec le collier Tractive Plus, suivi en direct automatique et carte en direct pendant la promenade
 - 🛵 **Ma tournée 1.9** : import et synchronisation des contacts du téléphone, suppression de plusieurs clients d'un coup
 - 📱 **Applis Android 2.2** : ces nouveautés, plus trois widgets chacune et une nouvelle icône
+- 🎒 **Sac à dos LED 1.7** : ton image, ton GIF ou une icône comme animation par défaut
 - 📡 **SFR Box Plus 0.7** : débit internet utilisé en direct et données échangées en Go
 - 🌴🚌 **Palm Bus 1.11.1** : au terminus, un bus à quai n'est plus annoncé « maintenant » pour ses départs suivants
 - 🐾 **Pet Manager 0.10.3** : les repères de promenade affichent l'heure à la seconde
