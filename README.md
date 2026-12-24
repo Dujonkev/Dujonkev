@@ -7,7 +7,7 @@
   </a>
 </p>
 
-Salut, moi c'est **Kévin** 👋 Je crée des intégrations **Home Assistant** en français, gratuites et pensées pour la vraie vie : mes bus, mes animaux, mon scooter, ma box, mes lumières, mon interphone et mes gadgets Bluetooth.
+Salut, moi c'est **Kévin** 👋 Je crée des intégrations **Home Assistant** en français, gratuites et pensées pour la vraie vie : mes bus, mes animaux, mon scooter, ma box, mes lumières, mon interphone, mon frigo et mes gadgets Bluetooth.
 
 <p align="center">
   <a href="https://dujonkev.github.io/mr-django-domotic/"><img src="https://img.shields.io/badge/Mon%20site-tous%20les%20tutos-FFD21F?style=for-the-badge&labelColor=14213D" alt="Mon site avec tous les tutos"></a>
@@ -15,7 +15,7 @@ Salut, moi c'est **Kévin** 👋 Je crée des intégrations **Home Assistant** e
   <a href="https://buymeacoffee.com/mrdjango"><img src="https://img.shields.io/badge/M'offrir%20un%20caf%C3%A9-FF813F?style=for-the-badge&logo=buymeacoffee&logoColor=white" alt="M'offrir un café"></a>
 </p>
 
-## 🧩 Mes 9 intégrations
+## 🧩 Mes 11 intégrations
 
 Clique sur une tuile pour ouvrir son tuto pas à pas.
 
@@ -64,7 +64,7 @@ Notifications, GIF et météo sur un écran 64×64<br><br>
 <td width="33%" valign="top" align="center">
 <a href="https://dujonkev.github.io/mr-django-domotic/sfr-box-plus.html"><img src="images/sfr-box-plus.png" alt="SFR Box Plus" width="100%"></a><br>
 Appareils, coupures internet et Wi-Fi, par bouton WPS<br><br>
-<b><a href="https://dujonkev.github.io/mr-django-domotic/sfr-box-plus.html">Tuto</a></b> · <a href="https://github.com/Dujonkev/sfr-box-plus">Code</a> · <a href="https://forum.hacf.fr/t/86344">Forum</a><br>
+<b><a href="https://dujonkev.github.io/mr-django-domotic/sfr-box-plus.html">Tuto</a></b> · <a href="https://github.com/Dujonkev/sfr-box-plus">Code</a> · <a href="https://forum.hacf.fr/t/86344">Forum</a> · <a href="https://lafibre.info/sfr-les-news/sfr-box-plus-suivre-sa-box-sfr-dans-home-assistant-en-local-teste-sur-box-8/">La Fibre</a><br>
 <img src="https://img.shields.io/github/v/release/Dujonkev/sfr-box-plus?label=version&color=0b5fa5" alt="Dernière version"><sub></sub>
 </td>
 <td width="33%" valign="top" align="center">
@@ -80,14 +80,37 @@ Caméra, ouverture de porte, sonnette et dernier visiteur<br><sub>fork de <a hre
 <img src="https://img.shields.io/github/v/release/Dujonkev/home_assistant_comelit_intercom?label=version&color=0b5fa5" alt="Dernière version"><sub></sub>
 </td>
 </tr>
+<tr>
+<td width="33%" valign="top" align="center">
+<a href="https://dujonkev.github.io/mr-django-domotic/frigo-guard.html"><img src="images/frigo-guard.png" alt="Frigo Guard" width="100%"></a><br>
+Prévient quand le frigo ou le congélateur se réchauffe<br><br>
+<b><a href="https://dujonkev.github.io/mr-django-domotic/frigo-guard.html">Tuto</a></b> · <a href="https://github.com/Dujonkev/frigo-guard">Code</a><br>
+<img src="https://img.shields.io/github/v/release/Dujonkev/frigo-guard?label=version&color=0b5fa5" alt="Dernière version"><sub> · 🆕 nouvelle</sub>
+</td>
+<td width="33%" valign="top" align="center">
+<a href="https://dujonkev.github.io/mr-django-domotic/capteur-watch.html"><img src="images/capteur-watch.png" alt="Capteur Watch" width="100%"></a><br>
+Repère les capteurs muets et les piles faibles<br><br>
+<b><a href="https://dujonkev.github.io/mr-django-domotic/capteur-watch.html">Tuto</a></b> · <a href="https://github.com/Dujonkev/capteur-watch">Code</a><br>
+<img src="https://img.shields.io/github/v/release/Dujonkev/capteur-watch?label=version&color=0b5fa5" alt="Dernière version"><sub> · 🆕 nouvelle</sub>
+</td>
+</tr>
 </table>
 
 Toutes s'installent depuis **Paramètres → Marketplace** dans Home Assistant : cherche les intégrations ⭐ officielles par leur nom, et utilise **Ajouter grâce à un lien** pour les autres.
 
 <details>
-<summary><b>🆕 Quoi de neuf (22 décembre 2026)</b></summary>
+<summary><b>🆕 Quoi de neuf (24 décembre 2026)</b></summary>
 
-**Chaque intégration a maintenant sa carte de tableau de bord**, chargée automatiquement, en thème clair ou sombre. Le détail est dans le journal des versions de chaque dépôt et sur [le forum](https://forum.hacf.fr/u/django06/activity/topics).
+**Deux nouvelles intégrations et des corrections**
+
+- 🧊 **Frigo Guard 1.0** : durée et vitesse du réchauffement, capteur muet, porte oubliée, blueprint d'alerte
+- 🔇 **Capteur Watch 1.0** : capteurs figés, sans état ou à pile faible, blueprint d'alerte
+- 🌴🚌 **Palm Bus 1.11.1** : au terminus, un bus à quai n'est plus annoncé « maintenant » pour ses départs suivants
+- 🐾 **Pet Manager 0.10.3** : les repères de promenade affichent l'heure à la seconde
+
+**22 décembre 2026**
+
+**Neuf intégrations ont maintenant leur carte de tableau de bord**, chargée automatiquement, en thème clair ou sombre. Le détail est dans le journal des versions de chaque dépôt et sur [le forum](https://forum.hacf.fr/u/django06/activity/topics).
 
 - 🐾 **Pet Manager 0.10** : carte modernisée, dernier repas et temps de promenade du jour
 - 🐶 **Tractive Plus 0.8** : carte dédiée, distance et direction depuis la maison
