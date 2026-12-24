@@ -63,7 +63,7 @@ Notifications, GIF et météo sur un écran 64×64<br><br>
 <tr>
 <td width="33%" valign="top" align="center">
 <a href="https://dujonkev.github.io/mr-django-domotic/sfr-box-plus.html"><img src="images/sfr-box-plus.png" alt="SFR Box Plus" width="100%"></a><br>
-Appareils, coupures internet et Wi-Fi, par bouton WPS<br><br>
+Débit utilisé, appareils, coupures et Wi-Fi, par bouton WPS<br><br>
 <b><a href="https://dujonkev.github.io/mr-django-domotic/sfr-box-plus.html">Tuto</a></b> · <a href="https://github.com/Dujonkev/sfr-box-plus">Code</a> · <a href="https://forum.hacf.fr/t/86344">Forum</a> · <a href="https://lafibre.info/sfr-les-news/sfr-box-plus-suivre-sa-box-sfr-dans-home-assistant-en-local-teste-sur-box-8/">La Fibre</a><br>
 <img src="https://img.shields.io/github/v/release/Dujonkev/sfr-box-plus?label=version&color=0b5fa5" alt="Dernière version"><sub></sub>
 </td>
@@ -108,6 +108,7 @@ Toutes s'installent depuis **Paramètres → Marketplace** dans Home Assistant :
 - 🐾 **Pet Manager 0.12** : lien avec le collier Tractive Plus, suivi en direct automatique et carte en direct pendant la promenade
 - 🛵 **Ma tournée 1.9** : import et synchronisation des contacts du téléphone, suppression de plusieurs clients d'un coup
 - 📱 **Applis Android 2.2** : ces nouveautés, plus trois widgets chacune et une nouvelle icône
+- 📡 **SFR Box Plus 0.7** : débit internet utilisé en direct et données échangées en Go
 - 🌴🚌 **Palm Bus 1.11.1** : au terminus, un bus à quai n'est plus annoncé « maintenant » pour ses départs suivants
 - 🐾 **Pet Manager 0.10.3** : les repères de promenade affichent l'heure à la seconde
 
