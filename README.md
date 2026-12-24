@@ -104,7 +104,7 @@ Toutes s'installent depuis **Paramètres → Marketplace** dans Home Assistant :
 **Deux nouvelles intégrations et des corrections**
 
 - 🧊 **Frigo Guard 1.1** : durée et vitesse du réchauffement, humidité, pile du capteur, pause cuisine, conseil de réglage et carte dédiée
-- 🔇 **Capteur Watch 1.0** : capteurs figés, sans état ou à pile faible, blueprint d'alerte
+- 🔇 **Capteur Watch 1.1** : capteurs figés, sans état ou à pile faible, blueprint d'alerte, appareils à ignorer par étiquette
 - 🐾 **Pet Manager 0.12** : lien avec le collier Tractive Plus, suivi en direct automatique et carte en direct pendant la promenade
 - 🛵 **Ma tournée 1.9** : import et synchronisation des contacts du téléphone, suppression de plusieurs clients d'un coup
 - 📱 **Applis Android 2.2** : ces nouveautés, plus trois widgets chacune et une nouvelle icône
