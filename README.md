@@ -84,13 +84,13 @@ Caméra, ouverture de porte, sonnette et dernier visiteur<br><sub>fork de <a hre
 <td width="33%" valign="top" align="center">
 <a href="https://dujonkev.github.io/mr-django-domotic/frigo-guard.html"><img src="images/frigo-guard.png" alt="Frigo Guard" width="100%"></a><br>
 Réchauffement, humidité, pile du capteur et pause cuisine<br><br>
-<b><a href="https://dujonkev.github.io/mr-django-domotic/frigo-guard.html">Tuto</a></b> · <a href="https://github.com/Dujonkev/frigo-guard">Code</a><br>
+<b><a href="https://dujonkev.github.io/mr-django-domotic/frigo-guard.html">Tuto</a></b> · <a href="https://github.com/Dujonkev/frigo-guard">Code</a> · <a href="https://forum.hacf.fr/t/86967">Forum</a><br>
 <img src="https://img.shields.io/github/v/release/Dujonkev/frigo-guard?label=version&color=0b5fa5" alt="Dernière version"><sub> · 🆕 nouvelle</sub>
 </td>
 <td width="33%" valign="top" align="center">
 <a href="https://dujonkev.github.io/mr-django-domotic/capteur-watch.html"><img src="images/capteur-watch.png" alt="Capteur Watch" width="100%"></a><br>
 Repère les capteurs muets et les piles faibles<br><br>
-<b><a href="https://dujonkev.github.io/mr-django-domotic/capteur-watch.html">Tuto</a></b> · <a href="https://github.com/Dujonkev/capteur-watch">Code</a><br>
+<b><a href="https://dujonkev.github.io/mr-django-domotic/capteur-watch.html">Tuto</a></b> · <a href="https://github.com/Dujonkev/capteur-watch">Code</a> · <a href="https://forum.hacf.fr/t/86968">Forum</a><br>
 <img src="https://img.shields.io/github/v/release/Dujonkev/capteur-watch?label=version&color=0b5fa5" alt="Dernière version"><sub> · 🆕 nouvelle</sub>
 </td>
 </tr>
@@ -105,6 +105,7 @@ Toutes s'installent depuis **Paramètres → Marketplace** dans Home Assistant :
 
 - 🧊 **Frigo Guard 1.1** : durée et vitesse du réchauffement, humidité, pile du capteur, pause cuisine, conseil de réglage et carte dédiée
 - 🔇 **Capteur Watch 1.0** : capteurs figés, sans état ou à pile faible, blueprint d'alerte
+- 📱 **Applis Android 2.1** : trois widgets pour l'écran d'accueil et une nouvelle icône, pour Pet Manager 0.11 et Ma tournée 1.8
 - 🌴🚌 **Palm Bus 1.11.1** : au terminus, un bus à quai n'est plus annoncé « maintenant » pour ses départs suivants
 - 🐾 **Pet Manager 0.10.3** : les repères de promenade affichent l'heure à la seconde
 
@@ -144,7 +145,7 @@ Mon sac à dos LED participe au [concours de Noël de la communauté HACF](https
 
 ## 🧰 Autres dépôts
 
-- 🔔 **[Ava Scenes](https://github.com/Dujonkev/ava-scenes)** : mes scènes de notification en français pour l'appli [Ava Pro](https://github.com/knoop7/Ava-Pro) (24 scènes : fumée, fuite, interphone, météo, tournées, bus, Django…).
+- 🔔 **[Ava Scenes](https://github.com/Dujonkev/ava-scenes)** : mes scènes de notification en français pour l'appli [Ava Pro](https://github.com/knoop7/Ava-Pro) (24 scènes : fumée, fuite, interphone, météo, tournées, bus, Django…). [Sujet sur le forum](https://forum.hacf.fr/t/86969)
 
 ## 🛠️ Outils
 
