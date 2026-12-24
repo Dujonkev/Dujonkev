@@ -83,7 +83,7 @@ Caméra, ouverture de porte, sonnette et dernier visiteur<br><sub>fork de <a hre
 <tr>
 <td width="33%" valign="top" align="center">
 <a href="https://dujonkev.github.io/mr-django-domotic/frigo-guard.html"><img src="images/frigo-guard.png" alt="Frigo Guard" width="100%"></a><br>
-Prévient quand le frigo ou le congélateur se réchauffe<br><br>
+Réchauffement, humidité, pile du capteur et pause cuisine<br><br>
 <b><a href="https://dujonkev.github.io/mr-django-domotic/frigo-guard.html">Tuto</a></b> · <a href="https://github.com/Dujonkev/frigo-guard">Code</a><br>
 <img src="https://img.shields.io/github/v/release/Dujonkev/frigo-guard?label=version&color=0b5fa5" alt="Dernière version"><sub> · 🆕 nouvelle</sub>
 </td>
@@ -103,7 +103,7 @@ Toutes s'installent depuis **Paramètres → Marketplace** dans Home Assistant :
 
 **Deux nouvelles intégrations et des corrections**
 
-- 🧊 **Frigo Guard 1.0** : durée et vitesse du réchauffement, capteur muet, porte oubliée, blueprint d'alerte
+- 🧊 **Frigo Guard 1.1** : durée et vitesse du réchauffement, humidité, pile du capteur, pause cuisine, conseil de réglage et carte dédiée
 - 🔇 **Capteur Watch 1.0** : capteurs figés, sans état ou à pile faible, blueprint d'alerte
 - 🌴🚌 **Palm Bus 1.11.1** : au terminus, un bus à quai n'est plus annoncé « maintenant » pour ses départs suivants
 - 🐾 **Pet Manager 0.10.3** : les repères de promenade affichent l'heure à la seconde
