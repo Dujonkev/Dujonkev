@@ -121,10 +121,11 @@ Toutes s'installent depuis **Paramètres → Marketplace** dans Home Assistant :
 <details>
 <summary><b>🆕 Quoi de neuf (25 décembre 2026)</b></summary>
 
-**Trois nouveautés pour Noël**
+**Les nouveautés de Noël**
 
 - 📍 **Qui est où 1.0** : la pièce de chaque personne avec la montre, le téléphone, les caméras et les détecteurs, son niveau de certitude, et un blueprint « lumières qui te suivent »
-- 🛵 **Carnet deux-roues 1.0** : compteur automatique, échéances au kilomètre ou à la date, dépenses et rappels
+- 🛵 **Carnet deux-roues 1.2** : compteur automatique, échéances au kilomètre ou à la date, dépenses et rappels, photo, traceur et position sur un plan
+- 🛵 **Ma tournée 1.10** : choix du scooter du jour, avec ses kilomètres dans le bon carnet d'entretien
 - 🏠 **Plan 3D Maison 1.0** : une carte 3D de ton logement, avec un éditeur pour dessiner ses pièces au doigt
 
 **24 décembre 2026**
