@@ -7,7 +7,7 @@
   </a>
 </p>
 
-Salut, moi c'est **Kévin** 👋 Je crée des intégrations **Home Assistant** en français, gratuites et pensées pour la vraie vie : mes bus, mes animaux, mon scooter, ma box, mes lumières, mon interphone, mon frigo et mes gadgets Bluetooth.
+Salut, moi c'est **Kévin** 👋 Je crée des intégrations **Home Assistant** en français, gratuites et pensées pour la vraie vie : mes bus, mes animaux, mes scooters, ma box, mes lumières, mon interphone, mon frigo et mes gadgets Bluetooth.
 
 <p align="center">
   <a href="https://dujonkev.github.io/mr-django-domotic/"><img src="https://img.shields.io/badge/Mon%20site-tous%20les%20tutos-FFD21F?style=for-the-badge&labelColor=14213D" alt="Mon site avec tous les tutos"></a>
@@ -15,7 +15,7 @@ Salut, moi c'est **Kévin** 👋 Je crée des intégrations **Home Assistant** e
   <a href="https://buymeacoffee.com/mrdjango"><img src="https://img.shields.io/badge/M'offrir%20un%20caf%C3%A9-FF813F?style=for-the-badge&logo=buymeacoffee&logoColor=white" alt="M'offrir un café"></a>
 </p>
 
-## 🧩 Mes 11 intégrations
+## 🧩 Mes 14 intégrations
 
 Clique sur une tuile pour ouvrir son tuto pas à pas.
 
@@ -85,13 +85,33 @@ Caméra, ouverture de porte, sonnette et dernier visiteur<br><sub>fork de <a hre
 <a href="https://dujonkev.github.io/mr-django-domotic/frigo-guard.html"><img src="images/frigo-guard.png" alt="Frigo Guard" width="100%"></a><br>
 Réchauffement, humidité, pile du capteur et pause cuisine<br><br>
 <b><a href="https://dujonkev.github.io/mr-django-domotic/frigo-guard.html">Tuto</a></b> · <a href="https://github.com/Dujonkev/frigo-guard">Code</a> · <a href="https://forum.hacf.fr/t/86967">Forum</a><br>
-<img src="https://img.shields.io/github/v/release/Dujonkev/frigo-guard?label=version&color=0b5fa5" alt="Dernière version"><sub> · 🆕 nouvelle</sub>
+<img src="https://img.shields.io/github/v/release/Dujonkev/frigo-guard?label=version&color=0b5fa5" alt="Dernière version"><sub></sub>
 </td>
 <td width="33%" valign="top" align="center">
 <a href="https://dujonkev.github.io/mr-django-domotic/capteur-watch.html"><img src="images/capteur-watch.png" alt="Capteur Watch" width="100%"></a><br>
 Repère les capteurs muets et les piles faibles<br><br>
 <b><a href="https://dujonkev.github.io/mr-django-domotic/capteur-watch.html">Tuto</a></b> · <a href="https://github.com/Dujonkev/capteur-watch">Code</a> · <a href="https://forum.hacf.fr/t/86968">Forum</a><br>
-<img src="https://img.shields.io/github/v/release/Dujonkev/capteur-watch?label=version&color=0b5fa5" alt="Dernière version"><sub> · 🆕 nouvelle</sub>
+<img src="https://img.shields.io/github/v/release/Dujonkev/capteur-watch?label=version&color=0b5fa5" alt="Dernière version"><sub></sub>
+</td>
+<td width="33%" valign="top" align="center">
+<a href="https://dujonkev.github.io/mr-django-domotic/qui-est-ou.html"><img src="images/qui-est-ou.png" alt="Qui est où" width="100%"></a><br>
+La pièce de chaque personne, et des lumières qui te suivent<br><br>
+<b><a href="https://dujonkev.github.io/mr-django-domotic/qui-est-ou.html">Tuto</a></b> · <a href="https://github.com/Dujonkev/qui-est-ou">Code</a><br>
+<img src="https://img.shields.io/github/v/release/Dujonkev/qui-est-ou?label=version&color=0b5fa5" alt="Dernière version"><sub> · 🆕 nouvelle</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top" align="center">
+<a href="https://dujonkev.github.io/mr-django-domotic/carnet-deux-roues.html"><img src="images/carnet-deux-roues.png" alt="Carnet deux-roues" width="100%"></a><br>
+Km, entretien, assurance et dépenses de ton deux-roues<br><br>
+<b><a href="https://dujonkev.github.io/mr-django-domotic/carnet-deux-roues.html">Tuto</a></b> · <a href="https://github.com/Dujonkev/carnet-deux-roues">Code</a><br>
+<img src="https://img.shields.io/github/v/release/Dujonkev/carnet-deux-roues?label=version&color=0b5fa5" alt="Dernière version"><sub> · 🆕 nouvelle</sub>
+</td>
+<td width="33%" valign="top" align="center">
+<a href="https://dujonkev.github.io/mr-django-domotic/plan-3d-maison.html"><img src="images/plan-3d-maison.png" alt="Plan 3D Maison" width="100%"></a><br>
+Ton logement en 3D, dessiné au doigt, lampes et personnes en direct<br><br>
+<b><a href="https://dujonkev.github.io/mr-django-domotic/plan-3d-maison.html">Tuto</a></b> · <a href="https://github.com/Dujonkev/plan-3d-maison">Code</a><br>
+<img src="https://img.shields.io/github/v/release/Dujonkev/plan-3d-maison?label=version&color=0b5fa5" alt="Dernière version"><sub> · 🆕 nouvelle</sub>
 </td>
 </tr>
 </table>
@@ -99,7 +119,15 @@ Repère les capteurs muets et les piles faibles<br><br>
 Toutes s'installent depuis **Paramètres → Marketplace** dans Home Assistant : cherche les intégrations ⭐ officielles par leur nom, et utilise **Ajouter grâce à un lien** pour les autres.
 
 <details>
-<summary><b>🆕 Quoi de neuf (24 décembre 2026)</b></summary>
+<summary><b>🆕 Quoi de neuf (25 décembre 2026)</b></summary>
+
+**Trois nouveautés pour Noël**
+
+- 📍 **Qui est où 1.0** : la pièce de chaque personne avec la montre, le téléphone, les caméras et les détecteurs, son niveau de certitude, et un blueprint « lumières qui te suivent »
+- 🛵 **Carnet deux-roues 1.0** : compteur automatique, échéances au kilomètre ou à la date, dépenses et rappels
+- 🏠 **Plan 3D Maison 1.0** : une carte 3D de ton logement, avec un éditeur pour dessiner ses pièces au doigt
+
+**24 décembre 2026**
 
 **Deux nouvelles intégrations et des corrections**
 
