@@ -125,6 +125,7 @@ Toutes s'installent depuis **Paramètres → Marketplace** dans Home Assistant :
 
 - 📍 **Qui est où 1.0** : la pièce de chaque personne avec la montre, le téléphone, les caméras et les détecteurs, son niveau de certitude, et un blueprint « lumières qui te suivent »
 - 🛵 **Carnet deux-roues 1.2** : compteur automatique, échéances au kilomètre ou à la date, dépenses et rappels, photo, traceur et position sur un plan
+- 🐾 **Pet Manager 0.14 et appli 2.4** : écran « Retrouver », son et lumière du collier, alerte d'éloignement, vue satellite et zones sur la carte
 - 🛵 **Ma tournée 1.10** : choix du scooter du jour, avec ses kilomètres dans le bon carnet d'entretien
 - 🏠 **Plan 3D Maison 1.0** : une carte 3D de ton logement, avec un éditeur pour dessiner ses pièces au doigt
 
