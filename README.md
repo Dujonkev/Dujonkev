@@ -96,7 +96,7 @@ Repère les capteurs muets et les piles faibles<br><br>
 <td width="33%" valign="top" align="center">
 <a href="https://dujonkev.github.io/mr-django-domotic/qui-est-ou.html"><img src="images/qui-est-ou.png" alt="Qui est où" width="100%"></a><br>
 La pièce de chaque personne, et des lumières qui te suivent<br><br>
-<b><a href="https://dujonkev.github.io/mr-django-domotic/qui-est-ou.html">Tuto</a></b> · <a href="https://github.com/Dujonkev/qui-est-ou">Code</a><br>
+<b><a href="https://dujonkev.github.io/mr-django-domotic/qui-est-ou.html">Tuto</a></b> · <a href="https://github.com/Dujonkev/qui-est-ou">Code</a> · <a href="https://forum.hacf.fr/t/86984">Forum</a><br>
 <img src="https://img.shields.io/github/v/release/Dujonkev/qui-est-ou?label=version&color=0b5fa5" alt="Dernière version"><sub> · 🆕 nouvelle</sub>
 </td>
 </tr>
@@ -104,13 +104,13 @@ La pièce de chaque personne, et des lumières qui te suivent<br><br>
 <td width="33%" valign="top" align="center">
 <a href="https://dujonkev.github.io/mr-django-domotic/carnet-deux-roues.html"><img src="images/carnet-deux-roues.png" alt="Carnet deux-roues" width="100%"></a><br>
 Km, entretien, assurance et dépenses de ton deux-roues<br><br>
-<b><a href="https://dujonkev.github.io/mr-django-domotic/carnet-deux-roues.html">Tuto</a></b> · <a href="https://github.com/Dujonkev/carnet-deux-roues">Code</a><br>
+<b><a href="https://dujonkev.github.io/mr-django-domotic/carnet-deux-roues.html">Tuto</a></b> · <a href="https://github.com/Dujonkev/carnet-deux-roues">Code</a> · <a href="https://forum.hacf.fr/t/86986">Forum</a><br>
 <img src="https://img.shields.io/github/v/release/Dujonkev/carnet-deux-roues?label=version&color=0b5fa5" alt="Dernière version"><sub> · 🆕 nouvelle</sub>
 </td>
 <td width="33%" valign="top" align="center">
 <a href="https://dujonkev.github.io/mr-django-domotic/plan-3d-maison.html"><img src="images/plan-3d-maison.png" alt="Plan 3D Maison" width="100%"></a><br>
 Ton logement en 3D, dessiné au doigt, lampes et personnes en direct<br><br>
-<b><a href="https://dujonkev.github.io/mr-django-domotic/plan-3d-maison.html">Tuto</a></b> · <a href="https://github.com/Dujonkev/plan-3d-maison">Code</a><br>
+<b><a href="https://dujonkev.github.io/mr-django-domotic/plan-3d-maison.html">Tuto</a></b> · <a href="https://github.com/Dujonkev/plan-3d-maison">Code</a> · <a href="https://forum.hacf.fr/t/86987">Forum</a><br>
 <img src="https://img.shields.io/github/v/release/Dujonkev/plan-3d-maison?label=version&color=0b5fa5" alt="Dernière version"><sub> · 🆕 nouvelle</sub>
 </td>
 </tr>
