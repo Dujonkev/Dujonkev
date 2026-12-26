@@ -116,7 +116,7 @@ Ton logement en 3D, dessiné au doigt, lampes et personnes en direct<br><br>
 <td width="33%" valign="top" align="center">
 <a href="https://dujonkev.github.io/mr-django-domotic/ma-sante.html"><img src="images/ma-sante.png" alt="Ma Santé" width="100%"></a><br>
 Pas, sommeil, cœur et séances depuis ton téléphone Android, chiffrés<br><br>
-<b><a href="https://dujonkev.github.io/mr-django-domotic/ma-sante.html">Tuto</a></b> · <a href="https://github.com/Dujonkev/ma-sante">Code</a><br>
+<b><a href="https://dujonkev.github.io/mr-django-domotic/ma-sante.html">Tuto</a></b> · <a href="https://github.com/Dujonkev/ma-sante">Code</a> · <a href="https://forum.hacf.fr/t/87003">Forum</a><br>
 <img src="https://img.shields.io/github/v/release/Dujonkev/ma-sante?label=version&color=0b5fa5" alt="Dernière version"><sub> · 🆕 nouvelle</sub>
 </td>
 </tr>
