@@ -128,6 +128,10 @@ Toutes s'installent depuis **Paramètres → Marketplace** dans Home Assistant :
 <summary><b>🆕 Quoi de neuf (26 décembre 2026)</b></summary>
 
 - ❤️ **Ma Santé 0.2** : nouvelle intégration avec son appli Android, pour voir ses pas, son sommeil, son cœur et ses séances depuis Health Connect
+- 🛵 **Carnet deux-roues 1.3** : pression des pneus avec alerte et détection de fuite lente, coût au kilomètre, autonomie estimée et appli Android
+- 📍 **Qui est où 1.1** : deux personnes dans la même pièce mieux reconnues, et une personne qui dort reste affichée
+- 🔇 **Capteur Watch 1.1.2** : le bouton explique l'attente après un redémarrage, et changer un réglage ne la relance plus
+- 🐶 **Tractive Plus 0.8.2**, 📡 **SFR Box Plus 0.7.3** et 🛵 **Ma tournée 1.10.1** : corrections d'affichage
 
 **25 décembre 2026**
 
@@ -176,9 +180,10 @@ Toutes s'installent depuis **Paramètres → Marketplace** dans Home Assistant :
 |:-:|---|---|:-:|
 | 🐾 | **Pet Manager** | Carte en direct avec ta position et le collier, pipi/caca géolocalisés, santé et courbe de poids, statistiques, trois widgets, hors ligne | [📥 APK](https://github.com/Dujonkev/pet-manager-home-assistant/releases/latest) |
 | 🛵 | **Ma tournée** | Livraison express, plan de la tournée, objectif du jour, clients synchronisés avec les contacts, trois widgets, export CSV et GPX, hors ligne | [📥 APK](https://github.com/Dujonkev/ma-tournee/releases/latest) |
+| 🔧 | **Carnet deux-roues** | Compteur, entretien, dépenses et pression des pneus, lecture des capteurs TPMSII en Bluetooth, deux widgets, export CSV | [📥 APK](https://github.com/Dujonkev/carnet-deux-roues/releases/latest) |
 | ❤️ | **Ma Santé** | Lit Health Connect et envoie tes données chiffrées toutes les 15 minutes environ, association par QR code, mise à jour depuis l'appli | [📥 APK](https://github.com/Dujonkev/ma-sante/releases/latest) |
 
-Pet Manager et Ma tournée se connectent à ton Home Assistant avec un jeton d'accès longue durée, Ma Santé avec un QR code. L'APK est joint à chaque release (fichier `.apk` dans les *Assets*).
+Pet Manager, Ma tournée et Carnet deux-roues se connectent à ton Home Assistant avec un jeton d'accès longue durée, Ma Santé avec un QR code. L'APK est joint à chaque release (fichier `.apk` dans les *Assets*).
 
 ## 🎄 Concours HACF Noël Vert 2026
 
