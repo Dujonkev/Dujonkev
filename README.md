@@ -179,7 +179,7 @@ Mon sac à dos LED participe au [concours de Noël de la communauté HACF](https
 
 ## 🧰 Autres dépôts
 
-- 🔔 **[Ava Scenes](https://github.com/Dujonkev/ava-scenes)** : mes scènes de notification en français pour l'appli [Ava Pro](https://github.com/knoop7/Ava-Pro) (24 scènes : fumée, fuite, interphone, météo, tournées, bus, Django…). [Sujet sur le forum](https://forum.hacf.fr/t/86969)
+- 🔔 **[Ava Scenes](https://github.com/Dujonkev/ava-scenes)** : mes scènes de notification en français pour l'appli [Ava Pro](https://github.com/knoop7/Ava-Pro) (36 scènes : fumée, fuite, interphone, météo, frigo, internet, tournées, bus, Django…). [Sujet sur le forum](https://forum.hacf.fr/t/86969)
 
 ## 🛠️ Outils
 
