@@ -7,7 +7,7 @@
   </a>
 </p>
 
-Salut, moi c'est **Kévin** 👋 Je crée des intégrations **Home Assistant** en français, gratuites et pensées pour la vraie vie : mes bus, mes animaux, mes scooters, ma box, mes lumières, mon interphone, mon frigo et mes gadgets Bluetooth.
+Salut, moi c'est **Kévin** 👋 Je crée des intégrations **Home Assistant** en français, gratuites et pensées pour la vraie vie : mes bus, mes animaux, mes scooters, ma box, mes lumières, mon interphone, mon frigo, ma santé et mes gadgets Bluetooth.
 
 <p align="center">
   <a href="https://dujonkev.github.io/mr-django-domotic/"><img src="https://img.shields.io/badge/Mon%20site-tous%20les%20tutos-FFD21F?style=for-the-badge&labelColor=14213D" alt="Mon site avec tous les tutos"></a>
@@ -15,7 +15,7 @@ Salut, moi c'est **Kévin** 👋 Je crée des intégrations **Home Assistant** e
   <a href="https://buymeacoffee.com/mrdjango"><img src="https://img.shields.io/badge/M'offrir%20un%20caf%C3%A9-FF813F?style=for-the-badge&logo=buymeacoffee&logoColor=white" alt="M'offrir un café"></a>
 </p>
 
-## 🧩 Mes 14 intégrations
+## 🧩 Mes 15 intégrations
 
 Clique sur une tuile pour ouvrir son tuto pas à pas.
 
@@ -113,13 +113,23 @@ Ton logement en 3D, dessiné au doigt, lampes et personnes en direct<br><br>
 <b><a href="https://dujonkev.github.io/mr-django-domotic/plan-3d-maison.html">Tuto</a></b> · <a href="https://github.com/Dujonkev/plan-3d-maison">Code</a> · <a href="https://forum.hacf.fr/t/86987">Forum</a><br>
 <img src="https://img.shields.io/github/v/release/Dujonkev/plan-3d-maison?label=version&color=0b5fa5" alt="Dernière version"><sub> · 🆕 nouvelle</sub>
 </td>
+<td width="33%" valign="top" align="center">
+<a href="https://dujonkev.github.io/mr-django-domotic/ma-sante.html"><img src="images/ma-sante.png" alt="Ma Santé" width="100%"></a><br>
+Pas, sommeil, cœur et séances depuis ton téléphone Android, chiffrés<br><br>
+<b><a href="https://dujonkev.github.io/mr-django-domotic/ma-sante.html">Tuto</a></b> · <a href="https://github.com/Dujonkev/ma-sante">Code</a><br>
+<img src="https://img.shields.io/github/v/release/Dujonkev/ma-sante?label=version&color=0b5fa5" alt="Dernière version"><sub> · 🆕 nouvelle</sub>
+</td>
 </tr>
 </table>
 
 Toutes s'installent depuis **Paramètres → Marketplace** dans Home Assistant : cherche les intégrations ⭐ officielles par leur nom, et utilise **Ajouter grâce à un lien** pour les autres.
 
 <details>
-<summary><b>🆕 Quoi de neuf (25 décembre 2026)</b></summary>
+<summary><b>🆕 Quoi de neuf (26 décembre 2026)</b></summary>
+
+- ❤️ **Ma Santé 0.2** : nouvelle intégration avec son appli Android, pour voir ses pas, son sommeil, son cœur et ses séances depuis Health Connect
+
+**25 décembre 2026**
 
 **Les nouveautés de Noël**
 
@@ -166,8 +176,9 @@ Toutes s'installent depuis **Paramètres → Marketplace** dans Home Assistant :
 |:-:|---|---|:-:|
 | 🐾 | **Pet Manager** | Carte en direct avec ta position et le collier, pipi/caca géolocalisés, santé et courbe de poids, statistiques, trois widgets, hors ligne | [📥 APK](https://github.com/Dujonkev/pet-manager-home-assistant/releases/latest) |
 | 🛵 | **Ma tournée** | Livraison express, plan de la tournée, objectif du jour, clients synchronisés avec les contacts, trois widgets, export CSV et GPX, hors ligne | [📥 APK](https://github.com/Dujonkev/ma-tournee/releases/latest) |
+| ❤️ | **Ma Santé** | Lit Health Connect et envoie tes données chiffrées toutes les 15 minutes environ, association par QR code, mise à jour depuis l'appli | [📥 APK](https://github.com/Dujonkev/ma-sante/releases/latest) |
 
-Elles se connectent à ton Home Assistant avec un jeton d'accès longue durée. L'APK est joint à chaque release (fichier `.apk` dans les *Assets*).
+Pet Manager et Ma tournée se connectent à ton Home Assistant avec un jeton d'accès longue durée, Ma Santé avec un QR code. L'APK est joint à chaque release (fichier `.apk` dans les *Assets*).
 
 ## 🎄 Concours HACF Noël Vert 2026
 
